@@ -57,11 +57,9 @@ spec:
             {{- if .Values.global.existingSecret }}
               CONFIG_ADMIN_PASSWORD="${LDAP_CONFIG_ADMIN_PASSWORD//\\/\\\\}"
               CONFIG_ADMIN_PASSWORD="${CONFIG_ADMIN_PASSWORD//\//\\\/}"
-              CONFIG_ADMIN_PASSWORD="${CONFIG_ADMIN_PASSWORD//\//\\\/}"
               CONFIG_ADMIN_PASSWORD="${CONFIG_ADMIN_PASSWORD//&/\\&}"
 
               ADMIN_PASSWORD="${LDAP_ADMIN_PASSWORD//\\/\\\\}"
-              ADMIN_PASSWORD="${ADMIN_PASSWORD//\//\\\/}"
               ADMIN_PASSWORD="${ADMIN_PASSWORD//\//\\\/}"
               ADMIN_PASSWORD="${ADMIN_PASSWORD//&/\\&}"
 
